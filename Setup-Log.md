@@ -1,6 +1,7 @@
 # Documentation for the setup process
 
-## 2021-01-07: Create Typescript NextJs Project:
+## Next.js with Typescript
+2021-01-07
 ```sh
 npx create-react-app gitcms
 touch tsconfig.js
@@ -17,7 +18,8 @@ git init
 adding types to index.tsx and _app.tsx
 ```
 
-## 2021-01-07: Create Coding Environment with Eslint, Prettier
+## Eslint, Prettier
+2021-01-07
 ```sh
 npm i -D 
     "@types/webpack-env": "^1.16.0",
@@ -82,7 +84,8 @@ package.json
 }
 ```
 
-## 2021-07-01 Adding postcss autoprefixer for css optimization
+## PostCSS Autoprefixer
+2021-01-07
 ```sh
 npm i -D
     "postcss": "^8.2.3",
@@ -96,4 +99,6 @@ package.json
   ],
 ```
 
-## 2021-07-01 Adding TailwindCSS
+## TailwindCSS
+2021-07-01
+
