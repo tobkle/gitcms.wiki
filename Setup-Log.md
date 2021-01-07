@@ -125,4 +125,63 @@ package.json
 
 ## TailwindCSS
 2021-07-01
+```sh
+npm i -D tailwindcss@latest
+npx tailwindcss init -p --full
+npm i -D
+    "tailwindcss": "^2.0.2",
+    "tailwindcss-children": "^2.1.0",
+    "@tailwindcss/aspect-ratio": "^0.2.0",
+    "@tailwindcss/forms": "^0.2.1",
+    "@tailwindcss/typography": "^0.3.1",
+    "@headlessui/react": "^0.2.0"
+npm i -D @fullhuman/postcss-purgecss postcss-import postcss-preset-env
+npm i -D cssnano
+````
 
+it automatically generates:
+* tailwind.config.js
+* postcss.config.js
+
+tailwind.config.json
+```json
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/aspect-ratio'),
+    require('@tailwindcss/typography'),
+    require('tailwindcss-children'),
+  ],
+```
+
+src/styles/tailwind.css
+```css
+/* purgecss start ignore */
+@import 'tailwindcss/base';
+/* purgecss end ignore */
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+```
+
+src/pages/_app.js
+```js
+import 'styles/tailwind.css';
+```
+
+postcss.config.js
+```js
+const purgecss = [
+  '@fullhuman/postcss-purgecss',
+  {
+    content: ['./components/**/*.js', './pages/**/*.js'],
+    defaultExtractor: (content) => content.match(/[\w-/:]+(?<!:)/g) || [],
+  },
+];
+
+module.exports = {
+  plugins: [
+    'tailwindcss',
+    ...(process.env.NODE_ENV === 'production' ? [purgecss] : []),
+    'postcss-preset-env',
+  ],
+};
+```
