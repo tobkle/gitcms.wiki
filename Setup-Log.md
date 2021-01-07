@@ -232,3 +232,14 @@ Copy the SQL commands from next-auth docu into new PostgreSQL Database and execu
 npx @client/cli generate
 ```
 
+## Writing to Github
+2021-01-07
+```sh
+npm i @octokit/rest
+npm i slugify
+npm i react-query
+```
+src/pages/api/github/publish.ts
+src/components/post.ts
+src/pages/_app.tsx
+src/lib/helpers.ts
