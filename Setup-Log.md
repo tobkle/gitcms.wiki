@@ -1,4 +1,4 @@
-# Documentation for the setup process
+# Documentation of Setup
 
 ## Next.js with Typescript
 2021-01-07
