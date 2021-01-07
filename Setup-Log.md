@@ -185,3 +185,50 @@ module.exports = {
   ],
 };
 ```
+
+## Next-Auth Prisma
+2021-01-07
+
+* Login with Github OAuth
+* Login with Google OAuth
+* Login with Email Verification
+
+```sh
+npm i next-auth nodemailer @prisma/client
+npm i -D @prisma/cli
+```
+
+.env
+```env
+NEXTAUTH_URL=
+AUTH_SECRET=
+JWT_SECRET=
+DATABASE_URL="postgresql:..."
+EMAIL_SERVER=
+EMAIL_FROM=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+GITHUB_PERSONAL_ACCESS_TOKEN=
+GITHUB_USER=
+GITHUB_REPO=
+GOOGLE_ID=
+GOOGLE_SECRET=
+CMS_CONTENT_FOLDER=
+CMS_CONTENT_TYPE_FILE=
+```
+
+src/pages/_app.tsx 
+src/pages/api/auth/[...next_auth].tsx
+lib/emails/verification-emails.tsx
+
+```sh
+npx @prisma/cli init
+```
+generates 
+prisma/prisma.schema
+
+Copy the SQL commands from next-auth docu into new PostgreSQL Database and execute
+```sh
+npx @client/cli generate
+```
+
