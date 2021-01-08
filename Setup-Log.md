@@ -243,3 +243,41 @@ src/pages/api/github/publish.ts
 src/components/post.ts
 src/pages/_app.tsx
 src/lib/helpers.ts
+
+## Create Site
+2021-01-08
+
+Schema Enhancements:
+* Site
+* Maintainer
+
+Create a new site and assign owner
+/api/site/create
+
+List sites for a owner (maintainer)
+/api/site/index
+
+Get all Repos
+/api/github/repos
+
+Check if a repo already exists
+/api/github/repoexists
+
+Show one Site in Admin mode
+/pages/site/[id].tsx
+
+Form for Site Creation
+/components/site/create.tsx
+
+List for Sites of User
+/components/site/list.tsx
+
+Proxy for react-form-hooks
+/hooks/use-form.ts
+
+Proxy for useSWR
+/hooks/use-swr.ts
+
+Proxy for useSession
+/hooks/use-session.ts
+
