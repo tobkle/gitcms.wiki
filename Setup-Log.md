@@ -281,3 +281,15 @@ Proxy for useSWR
 Proxy for useSession
 /hooks/use-session.ts
 
+## Style Lint
+2021-01-09
+
+Had some issues with css styling with tailwindcss:
+.vscode/settings.json
+```json
+  "scss.validate": false
+  "less.validate": false
+  "css.validate": false,
+```
+npm install --save-dev stylelint stylelint-config-standard
+npx stylelint "**/*.css" --fix
