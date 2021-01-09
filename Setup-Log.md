@@ -293,3 +293,35 @@ Had some issues with css styling with tailwindcss:
 ```
 npm install --save-dev stylelint stylelint-config-standard
 npx stylelint "**/*.css" --fix
+
+## Storybook
+2021-01-09
+
+Storybook relies still on Postcss 7 as Tailwind 2.0 on PostCss 8
+had to to use compat 7 mode:
+[Tailwind 2.0 Compatibility Mode](https://tailwindcss.com/docs/installation#post-css-7-compatibility-build)
+```sh
+npm uninstall tailwindcss postcss autoprefixer
+npm install tailwindcss@npm:@tailwindcss/postcss7-compat @tailwindcss/postcss7-compat postcss@^7 autoprefixer@^9
+```
+Adding...
+```sh
+npx sb init
+    "@babel/core": "^7.12.10",
+    "@storybook/addon-actions": "^6.1.11",
+    "@storybook/addon-essentials": "^6.1.11",
+    "@storybook/addon-links": "^6.1.11",
+    "@storybook/cli": "^6.1.11",
+    "@storybook/react": "^6.1.11",
+    "awesome-typescript-loader": "^5.2.1",
+    "babel-loader": "^8.2.2",
+```
+```
+rm yarn.lock
+npm i
+```
+
+cp tsconfig.json > .storybook
+adjust the paths with ../
+adjust .storybook/main.ts
+adjust .storybook/preview.ts to import the tailwind.css
