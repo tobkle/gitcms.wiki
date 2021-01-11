@@ -313,8 +313,8 @@ npx sb init
     "@storybook/addon-links": "^6.1.11",
     "@storybook/cli": "^6.1.11",
     "@storybook/react": "^6.1.11",
-    "awesome-typescript-loader": "^5.2.1",
     "babel-loader": "^8.2.2",
+npm i -D css-loader style-loader
 ```
 ```
 rm yarn.lock
@@ -325,3 +325,15 @@ cp tsconfig.json > .storybook
 adjust the paths with ../
 adjust .storybook/main.ts
 adjust .storybook/preview.ts to import the tailwind.css
+
+## Invite
+2021-01-11
+
+src/components/sites/invite
+src/pages/api/site/invite
+
+## Post Form updated
+2021-01-11
+
+src/components/sites/post
+src/pages/api/github/publish
