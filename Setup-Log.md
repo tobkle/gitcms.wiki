@@ -337,3 +337,21 @@ src/pages/api/site/invite
 
 src/components/sites/post
 src/pages/api/github/publish
+
+## Content Type, Heroicons as React Components
+2021-01-16
+2021-01-17
+
+Added Content Type Definition
+Added Content Type Fields Definition
+CRUD content types on Github
+
+src/pages/site/[siteId]/type
+
+src/components/ui/...
+select
+link
+image
+icon
+tree
+src/components/icons/... 
